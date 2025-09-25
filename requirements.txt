@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pymongo
+jinja2
+starlette
+bson
+python-multipart
+pydantic
+langchain
+langchain-openai
+openai
+python-dotenv
+pillow
